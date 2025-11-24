@@ -26,35 +26,29 @@ Welcome to the Modern Real Estate Marketplace project! This repository contains 
 
 To run the application locally, follow these steps:
 
-1. Clone the repository to your local machine:
-
-   ```bash
-   git clone https://github.com/ahzamkidwai/Modern-Real-Estate-Marketplace.git
-   ```
-
-2. Navigate to the project directory:
+1. Navigate to the project directory:
 
    ```bash
    cd Modern-Real-Estate-Marketplace
    ```
 
-3. Install dependencies:
+2. Install dependencies:
 
    ```bash
    npm install
    ```
 
-4. Set up environment variables:
+3. Set up environment variables:
 
    Create a `.env` file in the server directory and configure environment variables such as database connection strings and API keys.
 
-5. Start the development server:
+4. Start the development server:
 
    ```bash
    npm start
    ```
 
-6. Access the application through a web browser at [http://localhost:3000](http://localhost:3000).
+5. Access the application through a web browser at [http://localhost:3000](http://localhost:3000).
 
 ## Contributing
 
